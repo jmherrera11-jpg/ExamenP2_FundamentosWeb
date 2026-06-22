@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;  
+    margin: 0;
+}
+
+:root {
+    --color-principal: #412814;
+    --color-secundario: #9b6433;
+    --color-acento: #67869b;
+    --color-acento-2: #2d4a58;
+    --color-neutro: #969aa3;
+
+    --color-claro: #ffffff;
+    --color-texto: #222222;
+    --color-fondo: #f5f5f5;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+    
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    color: #2d4a58;
+    border-bottom: 2px solid #67869b;
+}
+
+h3 {
+    color: #2d4a58;
+}
+
+header,
+footer {
+    color: #ffffff;
+    background-color: #412814;
+    padding: 25px 18px;
+    text-align: center;
+}
+
+nav {
+    background-color: #9b6433;
+    padding: 25px 18px;
+    display: flex;
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 25px;
+    background-color: #969aa3;
+    color: #412814;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    gap: 12px;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background-color: #222222;
+}
+
+section, 
+article {
+    padding: 23px 18px;
+    width: 95%;
+    margin-bottom: 8px;
+    background-color: #969aa3;
+    border-radius: 10px;
+}
+
+img {
+    width: 150px;
+    min-width: 300px;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    text-justify: auto;
+    margin-bottom: 8px;
+}
+
+ul,
+ol {
+    padding-left: 28px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+section form {
+    background-color: #67869b;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 10px;
+    border: 1px solid #a8a8a7;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: row;
+    }
+
+    nav a {
+        
+        width: calc(30% - 12px);
+        
+        text-align: center;
+    }
+
+    h1 {
+        
+        font-size: 26px;
+    }
+
+    main,
+    aside {
+        
+        width: 95%;
+    }
+
+    section,
+    article,
+    aside {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+    
+    input,
+    select,
+    textarea,
+    button {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    input,
+    select,
+    textarea,
+    button,
+    meter,
+    progress,
+    audio {
+       
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 701px) and (max-width: 1024px) {   
+    h1 {
+        font-size: 30px;
+    }
+   
+    main {
+        width: 95%;
+    }
+    
+    section,
+    article,
+    aside {
+        padding: 20px;
+    }
+    
+    nav a {
+        padding: 7px 11px;
+        font-size: 14px;
+    }
+    
+    p {
+        font-size: 14px;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+        font-size: 15px;
+        padding: 8px;
+    }
+}
+
